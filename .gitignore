@@ -1,0 +1,11 @@
+# Build output
+build/
+cmake-build-*/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+compile_commands.json
+.cache/
